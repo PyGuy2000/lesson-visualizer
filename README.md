@@ -12,6 +12,11 @@ Each lesson shows as a diff on the diagram. Parts added in that lesson are green
 - 3 views: build-up, diff only, and with ghosts (later parts as outlines).
 - Light and dark themes, keyboard steps (arrow keys, 1 to 9), and a phone layout.
 
+## Example Video of lesson-visualizer applied to a third party lesson repo
+https://github.com/user-attachments/assets/e64c3d90-7e7b-497f-b084-21fa06baa9ba
+
+
+
 ## Requirements
 
 - [Claude Code](https://claude.com/claude-code)
